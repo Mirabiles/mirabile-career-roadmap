@@ -73,7 +73,7 @@ jobs:
 
       - name: Checkout repository
         if: steps.bypass.outputs.bypass != 'true'
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Extract PR data
         if: steps.bypass.outputs.bypass != 'true'
